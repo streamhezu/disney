@@ -59,11 +59,15 @@ Disney+ 官方目前允许一个订阅建立最多 7 个 Profile，并提供儿�
 
 ### 1. 星际放映厅
 
+![星际放映厅 Disney+ 合租优惠码 netflixhz](image/xingji-fangyingting.jpg)
+
 星际放映厅同时提供 Netflix、Disney+、Max、Spotify 和 YouTube 等服务，比较适合已经在同一平台购买其他订阅、希望统一查看订单的人。面对它的 Disney+ 商品，我会优先找四个字段：账号区、套餐期限、Profile 分配方式，以及发生家庭验证后的处理规则。页面没有写清楚时，先截图询问客服，比付款后再争论更省事。
 
 **优惠码：`netflixhz`** ｜ [通过 NetflixHz 入口查看](https://www.naifeistation.com/i/8S53WM)
 
 ### 2. 奈飞小铺
+
+![奈飞小铺 Disney+ 合租优惠码 nfxpsale](image/naifei-xiaopu.jpg)
 
 奈飞小铺是 NetflixHz 长期收录的平台之一，站内记录的 Disney+ 商品通常偏向年付或更长周期。它更值得用来比较“我已经确定会长期看”的需求，而不是第一次试水。长周期月均价格可能更低，但你同时把更多资金和更长的服务期交给第三方，所以要看清中途换号、补时、退款如何计算。
 
@@ -71,11 +75,15 @@ Disney+ 官方目前允许一个订阅建立最多 7 个 Profile，并提供儿�
 
 ### 3. 环球巴士
 
+![环球巴士 Disney+ 合租优惠码 bussale](image/huanqiu-bashi.jpg)
+
 环球巴士覆盖的数字订阅品类较多，适合拿来交叉比较不同周期的库存和首单价格。使用 `bussale` 后，不要只看页面上醒目的折扣标签，要确认订单总价、实际天数和商品类型有没有变化。若商品名称只写“Disney 会员”而没有账号区，也应该先问清楚。
 
 **优惠码：`bussale`** ｜ [通过 NetflixHz 入口查看](https://universalbus.cn/?s=bussale)
 
 ### 4. 银河录像局
+
+![银河录像局 Disney+ 合租优惠码 yinhesale](image/yinhe-luxiangju.jpg)
 
 银河录像局同样提供多种影音与数字服务，适合和其他平台做库存、期限及售后的横向比较。我的判断标准不会因为页面设计不同而改变：先确认地区和交付方式，再看 `yinhesale` 结算后的实付价。优惠是否仅限首单、能否与活动叠加，以当时的订单页为准。
 
